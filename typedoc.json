@@ -1,0 +1,14 @@
+{
+  "entryPoints": [
+    "./src/**/*.*"
+  ],
+  "tsconfig": "tsconfig.json",
+  "out": "./docs",
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "excludeExternals": true,
+  "theme": "default",
+  "readme": "README.md",
+  "name": "D365-UI-Test",
+  "categorizeByGroup": false
+}
